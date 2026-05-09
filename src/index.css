@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  @apply bg-[#0A0A0A] text-neutral-300 antialiased selection:bg-neutral-800 selection:text-white;
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Minimal modern scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+.glass-card {
+  @apply bg-[#121212] border border-neutral-800 transition-colors hover:border-neutral-700 hover:bg-[#151515];
+}
+
+.markdown-body {
+  @apply text-neutral-400 text-xs md:text-sm leading-relaxed break-words w-full overflow-hidden;
+}
+
+.markdown-body p {
+  @apply mb-4 last:mb-0;
+}
+
+.markdown-body strong {
+  @apply font-semibold text-neutral-100;
+}
+
+.markdown-body ul {
+  @apply list-disc list-outside ml-4 space-y-2 mb-4;
+}
+
+.markdown-body ol {
+  @apply list-decimal list-outside ml-4 space-y-2 mb-4;
+}
+
+.markdown-body code {
+  @apply font-mono text-[11px] bg-neutral-900 text-neutral-300 px-1 py-0.5 rounded border border-neutral-800 break-words;
+}
+
+.markdown-body pre {
+  @apply p-4 bg-neutral-900 border border-neutral-800 rounded mt-4 mb-4 overflow-x-auto;
+}
+
+.markdown-body pre code {
+  @apply p-0 border-none bg-transparent text-xs;
+}
+
+.markdown-body blockquote {
+  @apply pl-4 border-l-2 border-neutral-700 text-neutral-400 italic my-4;
+}
+
